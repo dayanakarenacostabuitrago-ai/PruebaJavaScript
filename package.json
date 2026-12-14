@@ -1,0 +1,7 @@
+{
+  "name": "prueba-js-practicantes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prueba de JavaScript para practicantes de desarrollo (DTI, Emprende Tu Carrera)",
+  "scripts": { "test": "node --test" }
+}
