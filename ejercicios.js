@@ -27,7 +27,24 @@ function sumarCarrito(items) {
  */
 function contarVocales(texto) {
   // Tu código aquí
-  
+  let textoLimpio = texto.toLowerCase();
+
+  textoLimpio = textoLimpio.replace(/á/g, 'a');
+  textoLimpio= textoLimpio.replace(/é/g , 'e');
+  textoLimpio = textoLimpio.replace(/í/g , 'i');
+  textoLimpio = textoLimpio.replace(/ó/g, 'o');
+  textoLimpio = textoLimpio.replace(/ú/g , 'u');
+  let contador = 0;
+  const vocales='aeiou';
+
+  for (let i = 0; i< textoLimpio.length; i++){
+    let letra = textoLimpio[i];
+
+    if(vocales.includes(letra)){
+      contador = contador+ 1;
+    }
+  }
+  return contador ;
 }
 
 /**
