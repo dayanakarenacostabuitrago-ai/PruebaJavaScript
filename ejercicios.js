@@ -56,7 +56,23 @@ function contarVocales(texto) {
 function esPalindromo(texto) {
   // Tu código aquí
 
- 
+let textoLimpio= texto.toLowerCase();
+
+  textoLimpio = textoLimpio.replace(/á/g , 'a');
+  textoLimpio = textoLimpio.replace(/é/g,'e');
+  textoLimpio = textoLimpio.replace(/í/g, 'i');
+  textoLimpio=textoLimpio.replace(/ó/g , 'o');
+  textoLimpio= textoLimpio.replace(/ú/g ,'u' );
+
+  textoLimpio = textoLimpio.replace(/\s/g,'');
+
+  let reverso = textoLimpio.split('').reverse().join('');
+
+  if(textoLimpio === reverso){
+    return true;
+  }else{
+    return false;
+  }
 }
 
 /**
