@@ -12,6 +12,12 @@
  */
 function sumarCarrito(items) {
   // Tu código aquí
+  let total = 0;
+  for (let producto of items){
+    let subtotal= producto.precio * producto.cantidad;
+    total = total + subtotal;
+  }
+  return total;
 }
 
 /**
@@ -21,6 +27,7 @@ function sumarCarrito(items) {
  */
 function contarVocales(texto) {
   // Tu código aquí
+  
 }
 
 /**
@@ -31,6 +38,8 @@ function contarVocales(texto) {
  */
 function esPalindromo(texto) {
   // Tu código aquí
+
+ 
 }
 
 /**
@@ -43,8 +52,9 @@ function esPalindromo(texto) {
  */
 function agruparPorTipo(equipos) {
   // Tu código aquí
-}
 
+  
+}
 /**
  * 5. Validar un correo.
  * Devuelve true si el correo tiene esta forma: texto sin espacios, una sola @,
@@ -53,6 +63,8 @@ function agruparPorTipo(equipos) {
  */
 function validarCorreo(correo) {
   // Tu código aquí
+
+  
 }
 
 module.exports = { sumarCarrito, contarVocales, esPalindromo, agruparPorTipo, validarCorreo }
