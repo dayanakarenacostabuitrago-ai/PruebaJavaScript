@@ -110,7 +110,29 @@ let resultado ={};
 function validarCorreo(correo) {
   // Tu código aquí
 
-  
+  if(correo.includes(' ')){
+    return false;
+  }
+
+  let partes = correo.split('@');
+
+  if(partes.length !==2)
+{
+  return false;
+}
+
+  let usuario = partes[0];
+  let dominio = partes[1];
+
+  if(usuario === ''){
+  return false;
+}
+
+  if(dominio === '' || dominio.includes('.') === false){
+    return false;
+  }
+
+  return true;
 }
 
 module.exports = { sumarCarrito, contarVocales, esPalindromo, agruparPorTipo, validarCorreo }
