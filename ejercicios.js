@@ -85,7 +85,20 @@ let textoLimpio= texto.toLowerCase();
  */
 function agruparPorTipo(equipos) {
   // Tu código aquí
+let resultado ={};
 
+  for (let i = 0; i< equipos.length; i++){
+    let equipo= equipos[i];
+    let tipo = equipo.tipo;
+    let nombre = equipo.nombre;
+
+    if(resultado[tipo]){
+      resultado[tipo].push(nombre);
+    }else{
+      resultado[tipo]= [nombre];
+    }
+  } 
+  return resultado;
   
 }
 /**
